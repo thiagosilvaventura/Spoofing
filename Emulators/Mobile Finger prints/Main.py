@@ -1,5 +1,5 @@
 """
-Chimera Lab - arquivo único.
+Mobile Finger Prints -Emulator.
 
 Gera perfis SINTÉTICOS de smartphone e troca atributos por valores incompatíveis
 ("quimeras"). Cada atributo é validado por métricas reais (Levenshtein, Jaccard,
@@ -1106,11 +1106,11 @@ def png_zip(users: list[dict], lang: str) -> bytes:
 # ==========================================================================
 # INTERFACE STREAMLIT
 # ==========================================================================
-st.set_page_config(page_title="Chimera Lab", page_icon="📱", layout="wide")
+st.set_page_config(page_title="Mobile Finger Prints", page_icon="📱", layout="wide")
 
 T = {
     "en": dict(
-        title="Chimera Lab",
+        title="Mobile Finger Prints",
         subtitle="Synthetic phones that show why an account looks like a bot, and how suspicious accounts get linked.",
         lang_btn="🇧🇷 Português", reset="↺ Reset",
         g_red="Blinking red line = chimera: this value contradicts the rest of the phone",
