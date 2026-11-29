@@ -8,6 +8,8 @@ Mobile Finger Prints
   <img src="https://img.shields.io/badge/Status-Educacional-8A2BE2" />
 </p>
 
+<img width="1091" height="873" alt="image" src="https://github.com/user-attachments/assets/3ac712ed-1b6c-4dda-a640-58a0f95e47ed" />
+
 ---
 
 ## 🧬 Sobre o projeto
@@ -90,6 +92,15 @@ Tambem implementei um mecanismo de correlacao entre dispositivos. Ele compara os
 | 🟠 Linha pontilhada | Dois usuarios apresentam inconsistencia no mesmo atributo, mas com valores diferentes |
 
 A primeira situacao representa uma correspondencia mais especifica. A segunda representa uma semelhanca estrutural, que isoladamente possui menor poder de associacao.
+
+<img width="920" height="558" alt="image" src="https://github.com/user-attachments/assets/b3be50fb-eced-4d73-834b-c67094d5b478" />
+
+
+
+<img width="1712" height="783" alt="image" src="https://github.com/user-attachments/assets/b9e6ffd0-9bcd-49f6-a54f-a1b7e1d849db" />
+
+
+
 
 ---
 
